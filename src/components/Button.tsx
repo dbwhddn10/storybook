@@ -1,13 +1,13 @@
+import React from 'react';
 
 type ButtonProps = {
   label: string;
-  onClick: () => void;
 };
 
-export default function Button({ label, onClick }: ButtonProps) {
+const Button: React.FC<ButtonProps> = ({ label }: ButtonProps) => {
   return (
-    <button onClick={onClick} style={{ padding: '8px 16px', fontSize: '16px' }}>
-      {label}
-    </button>
+    <button>{label}</button>
   );
 }
+
+export default Button;
