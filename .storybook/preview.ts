@@ -1,5 +1,5 @@
-const preview = {
-  tags: ["autodocs"],
-};
+import "../src/index.css";
+
+const preview = {};
 
 export default preview;
