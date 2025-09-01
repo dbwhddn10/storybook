@@ -6,7 +6,7 @@ type Props = {
 
 export const Button: React.FC<Props> = ({ label }: Props) => {
   return (
-    <button className="px-4 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700">
+    <button type="button" className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
       {label}
     </button>
   );

@@ -7,6 +7,15 @@ const config: StorybookConfig = {
     name: "@storybook/react-vite",
     options: {},
   },
+  viteFinal: async (config) => {
+    const { mergeConfig } = await import("vite");
+
+    config = mergeConfig(config, {
+      plugins: [(await import("@tailwindcss/vite")).default()],
+    });
+
+    return config;
+  },
 };
 
 export default config;
